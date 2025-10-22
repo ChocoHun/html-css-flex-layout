@@ -1,0 +1,43 @@
+.four-bg {
+  background-color: rgb(194, 187, 187);
+  width: 50%;
+  max-width: 500px;
+  aspect-ratio: 1/1;
+  margin: 50px auto;
+  padding: 10px;
+}
+
+.four-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 5px;
+}
+
+.header {
+  width: 100%;
+  flex: 2;
+  background-color: aquamarine;
+}
+
+.middle {
+  display: flex;
+  flex: 6;
+  gap: 5px;
+}
+
+.left-menu {
+  flex: 2;
+  background-color: beige;
+}
+
+.right-menu {
+  flex: 8;
+  background-color: blueviolet;
+}
+
+.footer {
+  width: 100%;
+  flex: 2;
+  background-color: green;
+}
